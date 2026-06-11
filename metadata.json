@@ -1,0 +1,6 @@
+{
+  "name": "Tide",
+  "description": "A beautiful, premium physics-based one-gesture puzzle runner where you control the water level to guide a small autonomous figure safely home.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
